@@ -1,0 +1,11 @@
+﻿@page
+@model CountriesModel
+
+<h1>Countries</h1>
+
+<ul class="country-list">
+    @foreach (var country in Model.Countries)
+    {
+        <li>@country</li>
+    }
+</ul>

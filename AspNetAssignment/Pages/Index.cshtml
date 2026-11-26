@@ -1,0 +1,19 @@
+﻿@page
+@model IndexModel
+
+<h1>Current Day of the Year</h1>
+
+<p>Today is day number: @Model.DayOfYear</p>
+
+<h2>Random English Letter</h2>
+
+<p>Your random letter is: @Model.RandomLetter</p>
+
+<h2>Restaurants</h2>
+
+<ul class="restaurant-list">
+    @foreach (var restaurant in Model.Restaurants)
+    {
+        <li>@restaurant</li>
+    }
+</ul>
